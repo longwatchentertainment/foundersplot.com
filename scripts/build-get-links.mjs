@@ -37,6 +37,7 @@ function page(ch) {
   .get .badges a { display: inline-block; transition: transform .15s, filter .15s; }
   .get .badges a:hover { filter: brightness(1.12); transform: translateY(-2px); }
   .get .badges img { height: 60px; width: auto; }
+  .get .site-link { margin-top: 28px; }
 </style>
 </head>
 <body>
@@ -48,6 +49,7 @@ function page(ch) {
     <a href="${apple}" rel="noopener"><img src="/assets/img/app-store-badge.svg" width="179" height="60" alt="Download on the App Store"></a>
     <a href="${play}" rel="noopener"><img src="/assets/img/google-play-badge.png" width="200" height="60" alt="Get it on Google Play"></a>
   </div>
+  <p class="site-link"><a href="/">See the full Founder's Plot website</a></p>
 </main>
 <script>
 (function () {
