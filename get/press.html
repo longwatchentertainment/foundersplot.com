@@ -12,7 +12,10 @@
 <style>
   .get { max-width: 520px; margin: 0 auto; padding: 48px 20px; text-align: center; }
   .get img { width: 120px; height: 120px; border-radius: 24px; }
-  .get .buttons { display: flex; flex-direction: column; gap: 12px; align-items: center; margin-top: 24px; }
+  .get .badges { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; align-items: center; margin-top: 24px; }
+  .get .badges a { display: inline-block; transition: transform .15s, filter .15s; }
+  .get .badges a:hover { filter: brightness(1.12); transform: translateY(-2px); }
+  .get .badges img { height: 60px; width: auto; }
 </style>
 </head>
 <body>
@@ -20,9 +23,9 @@
   <img src="/assets/img/icon-192.png" alt="Founder's Plot app icon">
   <h1>Founder's Plot: Orchard Tycoon</h1>
   <p id="status">Grow apples, make cider and pies, and build your own orchard business. Free on iPhone, iPad and Android.</p>
-  <div class="buttons">
-    <a class="button gold" href="https://apps.apple.com/app/apple-store/id6791411652?pt=121257875&ct=press&mt=8">Get it on the App Store</a>
-    <a class="button gold" href="https://play.google.com/store/apps/details?id=com.longwatch.foundersplot&referrer=utm_source%3Dpress%26utm_medium%3Dlink%26utm_campaign%3Dget">Get it on Google Play</a>
+  <div class="badges">
+    <a href="https://apps.apple.com/app/apple-store/id6791411652?pt=121257875&ct=press&mt=8" rel="noopener"><img src="/assets/img/app-store-badge.svg" width="179" height="60" alt="Download on the App Store"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.longwatch.foundersplot&referrer=utm_source%3Dpress%26utm_medium%3Dlink%26utm_campaign%3Dget" rel="noopener"><img src="/assets/img/google-play-badge.png" width="200" height="60" alt="Get it on Google Play"></a>
   </div>
 </main>
 <script>

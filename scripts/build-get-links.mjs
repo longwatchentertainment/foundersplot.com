@@ -2,7 +2,8 @@
 // social posts bring installs"). foundersplot.com/get/<channel> sends iPhones
 // and iPads to the App Store with Apple's campaign tags (pt = Long Watch's
 // provider token, ct = channel) and Android phones to Google Play with a
-// referrer (utm_source = channel). Computers see both store buttons. Installs
+// referrer (utm_source = channel). Computers see both official store badges (never plain buttons; Charles,
+// 2026-12-10). Installs
 // per channel then show in App Store Connect (Analytics, Acquisition,
 // Campaigns) and Play Console (acquisition by UTM source), and each page is
 // its own row under Paths in Cloudflare Web Analytics.
@@ -32,7 +33,10 @@ function page(ch) {
 <style>
   .get { max-width: 520px; margin: 0 auto; padding: 48px 20px; text-align: center; }
   .get img { width: 120px; height: 120px; border-radius: 24px; }
-  .get .buttons { display: flex; flex-direction: column; gap: 12px; align-items: center; margin-top: 24px; }
+  .get .badges { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; align-items: center; margin-top: 24px; }
+  .get .badges a { display: inline-block; transition: transform .15s, filter .15s; }
+  .get .badges a:hover { filter: brightness(1.12); transform: translateY(-2px); }
+  .get .badges img { height: 60px; width: auto; }
 </style>
 </head>
 <body>
@@ -40,9 +44,9 @@ function page(ch) {
   <img src="/assets/img/icon-192.png" alt="Founder's Plot app icon">
   <h1>Founder's Plot: Orchard Tycoon</h1>
   <p id="status">Grow apples, make cider and pies, and build your own orchard business. Free on iPhone, iPad and Android.</p>
-  <div class="buttons">
-    <a class="button gold" href="${apple}">Get it on the App Store</a>
-    <a class="button gold" href="${play}">Get it on Google Play</a>
+  <div class="badges">
+    <a href="${apple}" rel="noopener"><img src="/assets/img/app-store-badge.svg" width="179" height="60" alt="Download on the App Store"></a>
+    <a href="${play}" rel="noopener"><img src="/assets/img/google-play-badge.png" width="200" height="60" alt="Get it on Google Play"></a>
   </div>
 </main>
 <script>
