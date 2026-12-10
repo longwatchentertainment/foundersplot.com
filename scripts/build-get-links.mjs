@@ -32,7 +32,7 @@ function page(ch) {
 <link rel="stylesheet" href="/assets/css/content.css">
 <style>
   .get { max-width: 520px; margin: 0 auto; padding: 48px 20px; text-align: center; }
-  .get img { width: 120px; height: 120px; border-radius: 24px; }
+  .get > img { display: block; width: 120px; height: 120px; border-radius: 24px; margin: 0 auto; }
   .get .badges { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; align-items: center; margin-top: 24px; }
   .get .badges a { display: inline-block; transition: transform .15s, filter .15s; }
   .get .badges a:hover { filter: brightness(1.12); transform: translateY(-2px); }
