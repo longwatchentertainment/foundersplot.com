@@ -28,6 +28,6 @@ A few farm pieces were finished this week, before it opened:
 
 **The County Fair is still on.** Entries for the Winter Preserves Fair open December 19, and the fair weekend is January 9 and 10.
 
-**What's next.** Keep building toward the next tiers, and look back at how the farm's first weeks go so I can tune anything that needs it. If something on the farm feels off, or you have an idea, tell me. Your feedback helps more than anything.
+**What's next.** Keep building what comes after the farm, and look back at how the farm's first weeks go so I can tune anything that needs it. If something on the farm feels off, or you have an idea, tell me. Your feedback helps more than anything.
 
 Charles

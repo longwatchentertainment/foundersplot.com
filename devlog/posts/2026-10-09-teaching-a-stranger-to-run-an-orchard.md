@@ -4,7 +4,7 @@ Last week I spent a lot of time tapping through the game to see what I had broke
 
 **There is a Getting Started card now.** It sits at the top of the Orchard and shows one step at a time: harvest, sell, reach the Processing Shed, make your first juice. Finish a step and it pays out a small reward on its own. The point is that nobody should have to guess what comes next in their first hour. There is also a How to Play screen with seven short sections, reachable from the Account tab or the little question mark next to your coins.
 
-**Buttons say why they are greyed out.** Before, a Harvest button you could not press just sat there looking broken. Now it tells you: "Ready in 2h 41m," "Still growing," or "Needs care." Error messages got the same treatment. If the server says no, you get plain words instead of something that sounds like a crash. I also removed the phrase "Tier 2" from everything you read, since nobody should have to learn my internal name for the Processing Shed.
+**Buttons say why they are greyed out.** Before, a Harvest button you could not press just sat there looking broken. Now it tells you: "Ready in 2h 41m," "Still growing," or "Needs care." Error messages got the same treatment. If the server says no, you get plain words instead of something that sounds like a crash. I also took my internal name for the Processing Shed out of everything you read, since nobody should have to learn it.
 
 **Selling is much harder to miss.** The Harvested popup now offers Keep or "Sell these," with the dollar amount on the button. In my third test I noticed it was easy to tap Keep every time and end up with 228 apples, zero dollars, and a card telling me to sell. So during that step the card now has a "Sell all" button right on it.
 
