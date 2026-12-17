@@ -11,7 +11,7 @@
 // Add a channel: add it to CHANNELS and run `node scripts/build-get-links.mjs`.
 import { mkdirSync, writeFileSync } from 'node:fs';
 
-const CHANNELS = ['facebook', 'youtube', 'tiktok', 'press', 'website'];
+const CHANNELS = ['facebook', 'youtube', 'tiktok', 'press', 'website', 'creators'];
 const APPLE_PT = '121257875';
 const APPLE_ID = '6791411652';
 const PLAY_ID = 'com.longwatch.foundersplot';
